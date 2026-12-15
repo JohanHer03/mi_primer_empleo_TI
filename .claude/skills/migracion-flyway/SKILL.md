@@ -11,7 +11,7 @@ description: Crea migraciones Flyway para el esquema en Supabase (PostgreSQL). U
 
 - Ubicación: `backend/src/main/resources/db/migration/`.
 - Nombre: `V{n}__descripcion_en_snake_case.sql`, con `n` = el siguiente número libre (revisa los existentes).
-- **Nunca edites una migración ya aplicada** (en Supabase o en la máquina de la pareja): corrige con una nueva.
+- **Nunca edites una migración ya aplicada** (en Supabase o en otra máquina): corrige con una nueva.
   Flyway falla al arrancar si cambia el checksum de una aplicada.
 
 ## Convenciones

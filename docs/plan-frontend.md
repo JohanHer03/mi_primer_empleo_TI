@@ -1,6 +1,6 @@
 # Plan del frontend
 
-Ruta de acción aprobada el 2026-10-23. Sigue la columna de la Persona B del plan de 7 semanas
+Ruta de acción aprobada el 2026-10-23. Sigue la columna de frontend del plan de 7 semanas
 de `docs/fundamentacion.md`. Cada fase termina con `npm run lint` y `npm run build` sin errores y un pull request.
 
 ## Decisiones

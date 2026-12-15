@@ -1,7 +1,7 @@
 # Prompts para crear skills y agentes en Claude Code
 
 Cada prompt se pega en Claude Code desde la raíz del repositorio, con el `CLAUDE.md` ya en su lugar.
-Claude crea el archivo; ustedes lo revisan, lo ajustan y lo suben al repo para que la pareja trabaje igual.
+Claude crea el archivo; tú lo revisas, lo ajustas y lo subes al repo para que Claude Code trabaje siempre con las mismas reglas.
 
 Orden recomendado:
 

@@ -95,12 +95,12 @@ cd frontend && npm install && npm run dev
 ## Engineering workflow
 
 - One branch per feature and a reviewed pull request for every change (40+ PRs), with conventional commits.
-- API contract agreed before implementation ([`docs/contrato-api.md`](docs/contrato-api.md)).
+- API contract defined before implementation ([`docs/contrato-api.md`](docs/contrato-api.md)).
 - Technical decisions logged with their reasoning in [`CONTEXT.md`](CONTEXT.md).
 - AI-assisted development with Claude Code, guided by project rules in [`CLAUDE.md`](CLAUDE.md) and custom read-only review agents for architecture and security ([`.claude/`](.claude/)).
 
-## Team
+## Author
 
-Final-semester project for Software Engineering.
+Final-semester project for Software Engineering, designed and built end to end by:
 
 - **Johan Hernández**: [GitHub](https://github.com/JohanHer03) · [LinkedIn](https://www.linkedin.com/in/johanher)
