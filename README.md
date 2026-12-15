@@ -101,7 +101,6 @@ cd frontend && npm install && npm run dev
 
 ## Team
 
-Final-semester project for Software Engineering, built by a team of two:
+Final-semester project for Software Engineering.
 
 - **Johan Hernández**: [GitHub](https://github.com/JohanHer03) · [LinkedIn](https://www.linkedin.com/in/johanher)
-- <!-- TODO: teammate name + links -->
