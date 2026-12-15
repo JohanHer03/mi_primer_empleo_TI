@@ -1,6 +1,6 @@
 # CLAUDE.md — Plataforma de primer empleo TI (Medellín)
 
-Proyecto de fin de semestre de Ingeniería Informática (en pareja, 7 semanas).
+Proyecto de fin de semestre de Ingeniería Informática (individual, 7 semanas).
 Plataforma web que conecta estudiantes de últimos semestres y recién graduados de software
 en Medellín con vacantes de práctica y nivel junior, calculando su compatibilidad por
 habilidades y mostrando qué les falta para cada vacante. Alineado con ODS 8 (metas 8.6 y 8.b).
@@ -135,7 +135,7 @@ forman la lista "lo que te falta".
 - Código, clases y variables en español, salvo términos técnicos (`Controller`, `Repository`, `UseCase`, `Port`, `Dto`, `Mapper`).
 - DTOs como `record`.
 - Commits en español con prefijo: `feat:`, `fix:`, `test:`, `docs:`, `refactor:`.
-- Una rama por funcionalidad y pull request revisado por la otra persona.
+- Una rama por funcionalidad y pull request revisado antes de fusionar (con `/code-review` y los agentes `revisor-arquitectura` y `revisor-seguridad`).
 
 ## Plugins y skills
 

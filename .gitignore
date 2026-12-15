@@ -3,7 +3,7 @@
 !.env.example
 .vercel/
 
-# Claude Code: configuración personal de cada integrante
+# Claude Code: configuración personal de cada máquina
 .claude/settings.local.json
 
 # Backend

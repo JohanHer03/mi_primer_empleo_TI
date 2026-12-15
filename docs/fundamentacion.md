@@ -8,7 +8,7 @@ Construiremos una plataforma web que conecta a estudiantes de últimos semestres
 
 - **Para quién:** jóvenes desarrolladores sin experiencia formal y empresas que contratan talento junior.
 - **Por qué:** las vacantes junior piden experiencia que el recién graduado no tiene, mientras el sector TI reporta déficit de talento.
-- **Contexto académico:** proyecto de fin de semestre de Ingeniería Informática, en pareja, 6–7 semanas, con arquitectura hexagonal, Spring Boot, Spring Security, Supabase, React, Postman, Docker y Vercel, y mínimo 5 entidades.
+- **Contexto académico:** proyecto de fin de semestre de Ingeniería Informática, individual, 6–7 semanas, con arquitectura hexagonal, Spring Boot, Spring Security, Supabase, React, Postman, Docker y Vercel, y mínimo 5 entidades.
 - **Alineación:** ODS 8, metas 8.6 (jóvenes que no estudian ni trabajan) y 8.b (estrategias de empleo juvenil).
 
 ## Problema y justificación
@@ -262,9 +262,9 @@ Frontend y backend se despliegan en un solo proyecto de Vercel, cada uno como co
 
 ## Plan de trabajo (7 semanas)
 
-La persona A lidera backend y la B frontend, pero ambas participan en dominio y casos de uso. El sistema debe estar desplegado al final de la semana 5 para tener dos semanas de margen.
+Cada semana avanzan en paralelo el backend y el frontend, partiendo del dominio y los casos de uso. El sistema debe estar desplegado al final de la semana 5 para tener dos semanas de margen.
 
-| Semana | Persona A (backend) | Persona B (frontend) | Entregable |
+| Semana | Backend | Frontend | Entregable |
 | --- | --- | --- | --- |
 | 1 | Proyecto Spring, paquetes hexagonales, conexión a Supabase, migraciones Flyway | Proyecto React, rutas, layout, maqueta de pantallas | Repo, modelo de datos, CLAUDE.md |
 | 2 | Registro, login, JWT, roles | Pantallas de login y registro, manejo del token | Autenticación funcionando de punta a punta |
@@ -274,10 +274,10 @@ La persona A lidera backend y la B frontend, pero ambas participan en dominio y 
 | 6 | Gestión de estados, errores, colección Postman completa | Paneles por rol, estados de carga y error | Versión candidata |
 | 7 | Correcciones, datos de prueba realistas, documentación | Pulido visual, pruebas de uso | Entrega y sustentación |
 
-**Prácticas de trabajo en pareja**
+**Prácticas de trabajo**
 
-- Una rama por funcionalidad y pull requests revisados por la otra persona.
-- Contrato de la API (rutas y DTOs) acordado antes de construir cada funcionalidad, para trabajar en paralelo.
+- Una rama por funcionalidad y pull requests revisados antes de fusionar.
+- Contrato de la API (rutas y DTOs) definido antes de construir cada funcionalidad, para que backend y frontend avancen en paralelo.
 - Datos semilla con empresas y vacantes realistas de Medellín para la demo.
 
 ## Riesgos y mitigaciones

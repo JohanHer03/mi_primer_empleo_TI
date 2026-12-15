@@ -49,6 +49,7 @@ Las más recientes arriba. Una línea por decisión: fecha, decisión y motivo.
 
 | Fecha | Decisión | Motivo |
 | --- | --- | --- |
+| 2026-12-14 | La documentación refleja un solo autor (Johan Hernández) en el equipo y en el plan de trabajo | El proyecto lo desarrolló una sola persona de principio a fin |
 | 2026-11-18 | Ajustes de la revisión del cambio de contraseña (revisores de arquitectura y seguridad y metodología de Cloudflare): una cuenta desactivada recibe 403 después de verificar la actual; el mensaje de éxito avisa que las otras sesiones siguen activas hasta 2 horas; el contrato 8.1 documenta 403 y 404. BCrypt sigue dentro de la transacción | Hallazgo principal: la ruta quedó fuera de la regla de Vercel para `/api/auth/`; el usuario la agregó a esa regla. Sin hallazgos críticos ni altos |
 | 2026-11-18 | Cambio de contraseña en `PUT /api/usuarios/me/contrasena` (cualquier rol, contrato 8): la actual errónea responde 400 y no 401, el orden es actual → política → distinta, y `PoliticaContrasena.validar` recibe el campo para el mensaje | El frontend cierra la sesión ante cualquier 401; quien no conoce la actual no aprende nada de la nueva. Recuperar una contraseña olvidada queda fuera (necesita correo) y los tokens anteriores valen hasta que vencen |
 | 2026-11-18 | Se revierte el rediseño de la landing (PR #38: simulador y Mona Sans) y vuelve la versión anterior; sale la dependencia `@fontsource-variable/mona-sans` | Al cliente no le gustó el nuevo diseño |
@@ -191,7 +192,6 @@ Notas de uso:
 
 ## Equipo
 
-| Persona | Rol principal |
+| Autor | Rol |
 | --- | --- |
-| Persona A | Backend (dominio, casos de uso, seguridad, despliegue del backend) |
-| Persona B | Frontend (pantallas, cliente de la API, despliegue del frontend) |
+| Johan Hernández | Autor único: backend, frontend, base de datos, despliegue y documentación |
