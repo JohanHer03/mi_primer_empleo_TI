@@ -3,7 +3,15 @@
 > 🇪🇸 Plataforma web que conecta a estudiantes de últimos semestres y recién graduados de software en Medellín con vacantes de práctica y nivel junior. Calcula la compatibilidad por habilidades y le muestra al candidato **qué le falta** para cada vacante. Documentación técnica en español en [`docs/`](docs/).
 
 **🔗 Live demo:** https://mi-primer-empleo-ti.vercel.app
-<!-- TODO: add a demo candidate and a demo company account, e.g. "Demo: candidato@demo.com / ••••" -->
+
+### Try it with a demo account
+
+| Role | Email | Password | What to try |
+|---|---|---|---|
+| **Candidate** | `laura.gomez@demo.example` | `Prueba1234*` | Search roles ranked by compatibility, open one to see the skill gap ("lo que te falta"), apply and track your applications |
+| **Company** | `talento@andinacodigo.example` | `Prueba1234*` | Review applicants sorted by compatibility, move them through the hiring pipeline, publish or edit a role |
+
+> These accounts are shared and their data may be reset at any time. Please don't change their passwords. The first request can take ~10 s while the backend wakes up.
 
 <!-- TODO: add a 20–30 s GIF here: docs/img/demo.gif -->
 
